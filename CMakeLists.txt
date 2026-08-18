@@ -16,7 +16,6 @@ target_include_directories(hybrid_sim PUBLIC include)
 
 # C++20 must travel as usage requirement so downstream consumers that link
 # hybrid_sim::hybrid_sim can compile public headers using C++20 features.
-# This line is standard CMake and is authored here by human/1P for Task2 baseline.
 target_compile_features(hybrid_sim PUBLIC cxx_std_20)
 
 add_library(hybrid_sim::hybrid_sim ALIAS hybrid_sim)
